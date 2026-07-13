@@ -568,6 +568,45 @@
     .talk{ grid-template-columns: 40px 1fr 20px; row-gap: 4px }
     .talk-meta{ grid-column: 2; text-align:left }
   }
+  .doc-feature{
+    display:grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 24px; align-items:center;
+    padding: 24px;
+    border: 1px solid var(--rule);
+    border-radius: 14px;
+    background: var(--bg-2);
+    margin-bottom: 28px;
+    transition: border-color .2s ease, transform .2s ease;
+  }
+  .doc-feature:hover{ border-color: var(--accent); transform: translateY(-2px) }
+  .doc-play{
+    width: 54px; height: 54px; border-radius: 50%;
+    display:grid; place-items:center;
+    background: var(--accent); color:#fff;
+    font-size: 17px; padding-left: 3px;
+    box-shadow: 0 0 0 6px var(--accent-wash);
+  }
+  .doc-eyebrow{
+    font-family:"JetBrains Mono", monospace;
+    font-size: 11px; letter-spacing:.14em; text-transform:uppercase;
+    color: var(--accent-ink);
+  }
+  .doc-title{
+    font-family:"Inter Tight", sans-serif;
+    font-size: 22px; font-weight: 500; letter-spacing:-0.015em;
+    margin: 7px 0 6px; color: var(--ink);
+  }
+  .doc-desc{ font-size: 14.5px; color: var(--ink-2); max-width: 62ch; margin:0 }
+  .doc-meta{
+    font-family:"JetBrains Mono", monospace;
+    font-size: 12px; color: var(--ink-3);
+    letter-spacing:.04em; text-align:right; white-space:nowrap;
+  }
+  @media (max-width:720px){
+    .doc-feature{ grid-template-columns: auto 1fr; padding: 20px }
+    .doc-meta{ grid-column: 2; text-align:left }
+  }
 
   /* Experience */
   .xp-row{
@@ -941,6 +980,16 @@
       <h2 class="section-title">KubeCon <span class="serif">&amp;</span> beyond</h2>
       <p class="section-desc">Regular speaker at KubeCon, ArgoCon, and cloud-native events. Sharing what I learn building Argo and operating it at scale.</p>
     </div>
+
+    <a class="doc-feature" href="https://youtu.be/ox3Gx3eCTCs?t=244" target="_blank">
+      <span class="doc-play">▶</span>
+      <span class="doc-body">
+        <span class="doc-eyebrow">Featured · CNCF Documentary</span>
+        <h3 class="doc-title">Inside Argo: Automating the Future</h3>
+        <span class="doc-desc">CNCF's documentary on how Argo grew from an internal project into a cloud-native standard — told by the people who built it.</span>
+      </span>
+      <span class="doc-meta">CNCF — 2024 · 13K views</span>
+    </a>
 
     <div class="talks">
       <a class="talk" href="https://www.youtube.com/watch?v=iLSblVlU9cQ" target="_blank">
