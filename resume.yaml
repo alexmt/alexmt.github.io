@@ -21,10 +21,16 @@ basics:
       username: amatyushentsev
       url: https://www.linkedin.com/in/amatyushentsev/
 work:
+  - company: Meta
+    position: Principal Engineer
+    website: https://meta.com
+    startDate: '2026-08-01'
+    summary: Leading CI/CD for the company.
   - company: Akuity
     position: Co-founder and Chief Architect at Akuity
     website: https://akuity.io
     startDate: '2022-03-01'
+    endDate: '2026-08-01'
     summary: Pushing Argo to the next level.
   - company: Intuit
     position: Principal Software Engineer
